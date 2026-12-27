@@ -1,0 +1,37 @@
+# IDS Monitor MTI - Python Dependencies
+# Modrn University Project 2026
+
+# Core Dependencies
+requests>=2.31.0
+urllib3>=2.0.0
+
+# GUI Framework
+tk>=0.1.0
+
+# Data Visualization
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# Email Support (Built-in libraries used: smtplib, email)
+# No additional packages needed
+
+# Note: The following are built-in Python modules (no installation needed):
+# - tkinter (GUI)
+# - ssl (SSL/TLS verification)
+# - socket (Network operations)
+# - json (Configuration management)
+# - datetime (Timestamp handling)
+# - subprocess (System commands)
+# - threading (Concurrent monitoring)
+# - hashlib (Content integrity)
+# - collections (Data structures)
+# - platform (OS detection)
+# - time (Sleep/delays)
+# - os (File operations)
+
+# Optional: For better performance
+certifi>=2023.7.22
+
+# Installation Instructions:
+# Run: pip install -r requirements.txt
+# Or: python -m pip install -r requirements.txt

@@ -1,0 +1,36 @@
+{
+  "sites": [
+    "https://www.google.com",
+    "https://www.github.com",
+    "https://elearning-01.mti.edu.eg"
+  ],
+  "network_devices": [
+    {
+      "ip": "192.168.1.1",
+      "name": "Main Router"
+    },
+    {
+      "ip": "192.168.1.100",
+      "name": "Server "
+    },
+   {
+      "ip": "192.168.1.255",
+      "name": "Broadcast "
+    },
+    {
+      "ip": "8.8.8.8",
+      "name": "Google DNS"
+    }
+  ],
+  "check_interval": 60,
+  "ssl_warning_days": 30,
+  "email_alerts": false,
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "your.email@gmail.com",
+  "smtp_password": "your_app_password_here",
+  "alert_email": "alerts@example.com",
+  "telegram_alerts": false,
+  "telegram_bot_token": "1234567890:ABCdefGHIjklMNOpqrsTUVwxyz-EXAMPLE",
+  "telegram_chat_id": "123456789"
+}
